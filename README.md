@@ -54,6 +54,27 @@ It does not include application source code, production data, customer informati
 The description is a high-level functional overview and does not constitute a statement of regulatory compliance, validation status or qualification for use in a regulated production environment.
 
 ## Technology
+## Application Screenshots
+
+The following screenshots provide an overview of selected areas of the platform.
+
+### Project Dashboard
+
+Overview of project activities, progress indicators and pending actions.
+
+![Project Dashboard](screenshots/01-dashboard-anon.png)
+
+### Machine Configuration & Recipes
+
+Organization of product recipes, machine setup parameters and configuration versions.
+
+![Machine Configuration](screenshots/02-configurazione-anon.png)
+
+### Product Archive
+
+Structured product records and related technical information.
+
+![Product Archive](screenshots/03-archivio-prodotti-anon.png)
 
 The implementation stack is intentionally not disclosed.
 
