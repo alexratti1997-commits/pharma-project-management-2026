@@ -90,6 +90,10 @@ Structured product records and related technical information.
 
 The implementation stack is intentionally not disclosed.
 
+## Project Documentation
+
+[Download the Project Overview (PDF)](screenshots/Pharma-Project-Platform-Overview-1.pdf)
+
 ---
 
 *Project overview – 2026*
