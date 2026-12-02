@@ -43,7 +43,19 @@ To provide a structured digital environment that improves project visibility, in
 
 ## Screenshots
 
-Anonymized interface screenshots will be added to this repository to illustrate the main functional areas.
+## Application Screenshots
+
+### Project Dashboard
+
+![Project Dashboard](screenshots/01-dashboard-anon.png)
+
+### Machine Configuration & Recipes
+
+![Machine Configuration](screenshots/02-configurazione-anon.png)
+
+### Product Archive
+
+![Product Archive](screenshots/03-archivio-prodotti-anon.png)
 
 ## Confidentiality
 
